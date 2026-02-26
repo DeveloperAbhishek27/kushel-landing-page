@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.no-scrollbar::-webkit-scrollbar {
+  height: 0px;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.input {
+  @apply w-full bg-white rounded px-3 py-2 outline-none  focus:border-primary;
+}
